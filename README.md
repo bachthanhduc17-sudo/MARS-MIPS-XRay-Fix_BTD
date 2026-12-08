@@ -1,6 +1,7 @@
 # MARS – Sửa lỗi công cụ MIPS X-Ray
 
 Bản sửa lỗi công cụ mô phỏng datapath **MIPS X-Ray** trong MARS 
+
 **Sinh viên:** Bạch Thành Đức – MSSV: 25520318 | **Môn:** Thực hành Kiến trúc máy tính (UIT)
 
 ## Nội dung chính đã sửa
